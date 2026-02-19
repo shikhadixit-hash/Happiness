@@ -1,0 +1,15 @@
+---
+title: "index"
+format: html
+---
+
+```{r}
+library(reactable)
+```
+```{r}
+reactable(infert)
+```
+```{r}
+plot(women)
+```
+
